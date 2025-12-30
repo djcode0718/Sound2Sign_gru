@@ -1,0 +1,15 @@
+# Core Frameworks
+streamlit
+opencv-python
+numpy
+mediapipe==0.10.21
+
+# Deep Learning & AI
+tensorflow>=2.15.0
+faster-whisper
+speechrecognition
+requests
+
+# Utilities
+streamlit-mic-recorder
+tqdm
